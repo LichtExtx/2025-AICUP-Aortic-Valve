@@ -1,0 +1,24 @@
+# 忽略 Python 快取
+__pycache__/
+*.py[cod]
+
+# 忽略大型資料集 (原本的圖片與裁切後的圖片)
+Data/
+training_image/
+training_label/
+testing_image/
+dataset_cropped_*/
+splits_fold*/
+
+# 忽略訓練輸出的權重與日誌 (太大了，不要上傳)
+runs/
+*.pt
+
+# 忽略系統檔案
+.DS_Store
+.vscode/
+.idea/
+
+# 忽略分析結果
+analysis_results/
+dataset_report.json
